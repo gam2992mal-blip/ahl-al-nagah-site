@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أهل النجاح — تحميل التطبيق الآن</title>
+  <meta name="description" content="الموقع الرسمي لتحميل تطبيق أهل النجاح لأهالي قرية النجاح، مركز بدر، محافظة البحيرة. دليل المحلات والخدمات والصيدليات والعيادات والمكتبات والأدوات المدرسية والمفقودات." />
+  <meta name="theme-color" content="#0B1F3A" />
+  <meta property="og:title" content="أهل النجاح — كل ما تحتاجه في مكان واحد" />
+  <meta property="og:description" content="حمّل تطبيق أهل النجاح الآن — دليل وخدمات قرية النجاح على هاتفك." />
+  <meta property="og:image" content="assets/logo.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-bg" src="assets/hero.jpg" alt="قرية النجاح" />
+    <div class="hero-overlay"></div>
+    <nav class="topbar container" aria-label="التنقل الرئيسي">
+      <div class="brand">
+        <img src="assets/logo.jpg" alt="شعار أهل النجاح" class="brand-logo" />
+        <div>
+          <div class="brand-name" id="brand-name">أهل النجاح</div>
+          <div class="brand-sub">قرية النجاح • مركز بدر • البحيرة</div>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a class="nav-link" href="#version-info">معلومات الإصدار</a>
+        <a class="nav-link" href="#install-guide">طريقة التثبيت</a>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <img src="assets/logo.jpg" alt="أيقونة تطبيق أهل النجاح" class="hero-app-icon" />
+      <h1 id="hero-title">أهل النجاح</h1>
+      <p class="tagline" id="hero-tagline">كل ما تحتاجه في مكان واحد</p>
+      <p class="hero-desc" id="app-description">
+        دليل وخدمات قرية النجاح الشامل على هاتفك: المحلات، المستشفيات، العيادات، الصيدليات، السوق، الصنايعية، التعليم، المكتبات والأدوات المدرسية، المفقودات، المواصلات والوظائف.
+      </p>
+
+      <!-- Release Metadata Pills -->
+      <div class="meta-grid" id="version-info" aria-label="معلومات الإصدار">
+        <div class="meta-card">
+          <span class="meta-label">رقم الإصدار</span>
+          <strong class="meta-value" id="meta-version">1.0</strong>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">حجم الملف</span>
+          <strong class="meta-value" id="meta-size">31.5 ميجابايت</strong>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">آخر تحديث</span>
+          <strong class="meta-value" id="meta-date">2026-12-28</strong>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">عدد التحميلات</span>
+          <strong class="meta-value" id="meta-downloads">0</strong>
+        </div>
+      </div>
+
+      <!-- Direct Google Drive APK Download Box -->
+      <div class="download-box" id="download-box">
+        <div class="status-msg loading" id="download-loading">
+          جارٍ التحقق من توفر ملف التطبيق…
+        </div>
+
+        <a
+          id="download-btn"
+          class="download-btn hidden"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z" />
+          </svg>
+          <span>تحميل التطبيق الآن</span>
+        </a>
+
+        <div class="status-msg unavailable hidden" id="download-unavailable">
+          <strong>ملف التطبيق (APK) غير متاح للتنزيل حاليًا</strong>
+          <p id="unavailable-reason">
+            تم إيقاف التحميل مؤقتًا أو لم يُضف رابط Google Drive صالح بعد.
+          </p>
+        </div>
+
+        <p class="download-note" id="direct-note">
+          تنزيل مباشر عبر Google Drive • متوافق مع Android 7.0+ • بدون تسجيل دخول للتطبيق أو إعلانات.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Release Notes -->
+    <section class="card section" id="release-notes-section">
+      <h2>معلومات الإصدار والتحديثات</h2>
+      <ul class="release-facts">
+        <li><strong>اسم التطبيق:</strong> <span id="details-name">أهل النجاح</span></li>
+        <li><strong>الإصدار:</strong> <span id="details-version">1.0 (كود البناء 1)</span></li>
+        <li><strong>حجم الملف:</strong> <span id="details-size">31.5 ميجابايت</span></li>
+        <li><strong>آخر تحديث:</strong> <span id="details-date">2026-12-28</span></li>
+        <li><strong>نوع الملف:</strong> Android APK — <code id="details-filename">ahl-elnagah.apk</code></li>
+        <li><strong>التوافق:</strong> <span id="details-android">هواتف أندرويد (Android 7.0+) فأحدث</span></li>
+        <li><strong>المصدر الرسمي للتحميل:</strong> <span id="details-source">Google Drive</span> (رابط عام آمن HTTPS)</li>
+      </ul>
+      <p id="release-notes-text" class="body-text release-notes-copy">
+        يشمل هذا الإصدار جميع أقسام دليل قرية النجاح: المحلات، المستشفيات والعيادات والصيدليات، قسم المكتبات والأدوات المدرسية بمنتجاتها وأسعارها وعروضها، السوق والصنايعية، الوظائف والمواصلات، المفقودات وأخبار القرية، ونظام التفعيل الداخلي بكود OTP من 6 أرقام.
+      </p>
+    </section>
+
+    <!-- Screenshots Gallery -->
+    <section class="section">
+      <div class="section-head">
+        <h2>صور ونظرة داخل التطبيق</h2>
+        <p>واجهات عربية بالكامل بتصميم عصري ومريح</p>
+      </div>
+      <div class="gallery" id="screenshots-gallery"></div>
+      <div class="feature-preview-grid" id="screenshots-fallback">
+        <div class="preview-tile">
+          <div class="tile-badge">الرئيسية</div>
+          <h3>13 قسمًا متكاملًا</h3>
+          <p>تصفّح المحلات والعيادات والصيدليات والمواصلات ببحث سريع ومنظم.</p>
+        </div>
+        <div class="preview-tile">
+          <div class="tile-badge">الأمان</div>
+          <h3>تفعيل داخلي بـ OTP</h3>
+          <p>تأكيد الحساب بكود من 6 أرقام يصل داخل التطبيق مباشرة لمدة 10 دقائق.</p>
+        </div>
+        <div class="preview-tile">
+          <div class="tile-badge">التجار</div>
+          <h3>لوحة صاحب المحل والمكتبة</h3>
+          <p>أضف محلك أو مكتبتك ومنتجاتك وأسعارك وإعلاناتك وتابع عدد الزيارات.</p>
+        </div>
+        <div class="preview-tile">
+          <div class="tile-badge">المجتمع</div>
+          <h3>المكتبات والمفقودات</h3>
+          <p>دليل المكتبات والأدوات المدرسية بالعروض والأسعار ومنشورات المفقودات وأخبار القرية.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section">
+      <div class="section-head">
+        <h2>أبرز مميزات أهل النجاح</h2>
+        <p>مصمم خصيصًا لخدمة أهالي قرية النجاح، مركز بدر، محافظة البحيرة</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card">
+          <h3>دليل شامل وموثّق</h3>
+          <p>بيانات المحلات والمستشفيات والعيادات والصيدليات (بما فيها صيدليات 24 ساعة) بعد مراجعة الإدارة.</p>
+        </article>
+        <article class="feature-card">
+          <h3>المكتبات والأدوات المدرسية</h3>
+          <p>استعراض المكتبات، بيانات التواصل، الموقع على الخريطة، صور المنتجات، الأسعار والعروض والخصومات.</p>
+        </article>
+        <article class="feature-card">
+          <h3>السوق والصنايعية والوظائف</h3>
+          <p>الوصول السريع للكهربائي والسباك والنجار وفني التكييف بالإضافة لفرص العمل وعروض المحلات.</p>
+        </article>
+        <article class="feature-card">
+          <h3>وضع ليلي وتصميم متجاوب</h3>
+          <p>واجهة عربية من اليمين إلى اليسار بالألوان الكحلي والذهبي والأبيض تدعم الوضع الليلي.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Android Installation Guide -->
+    <section class="card section" id="install-guide">
+      <h2>طريقة تثبيت التطبيق على هواتف أندرويد</h2>
+      <ol class="steps-list">
+        <li>اضغط على زر <strong>«تحميل التطبيق الآن»</strong> في أعلى الصفحة لبدء تنزيل ملف APK من Google Drive.</li>
+        <li>إذا ظهر تنبيه Google Drive «يتعذّر فحص الملف بحثًا عن فيروسات»، اضغط على <strong>«تنزيل على أي حال»</strong>.</li>
+        <li>افتح الملف من إشعارات الهاتف أو من تطبيق <strong>مدير الملفات / التنزيلات</strong>.</li>
+        <li>إذا طلب منك النظام السماح بتثبيت التطبيقات من هذا المصدر، فعّل خيار <strong>«السماح من هذا المصدر»</strong> ثم ارجع خطوة للخلف.</li>
+        <li>اضغط على <strong>«تثبيت»</strong>، وبعد الانتهاء اضغط <strong>«فتح»</strong> وسجّل حسابك للاستمتاع بجميع خدمات القرية.</li>
+      </ol>
+      <div class="security-tip">
+        تنبيه أمان: لا تقم بتحميل التطبيق إلا من هذه الصفحة الرسمية لإدارة «أهل النجاح». لا يطلب التطبيق أبدًا الرقم السري للمحفظة أو بيانات البطاقات البنكية.
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">أهل النجاح — كل ما تحتاجه في مكان واحد</div>
+      <div class="footer-credit">تطوير وإعداد: جمال موسى</div>
+      <div class="footer-note">قرية النجاح • مركز بدر • محافظة البحيرة • مصر</div>
+      <div class="footer-admin-wrap">
+        <a href="admin.html" class="footer-admin-link">لوحة إدارة الموقع</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

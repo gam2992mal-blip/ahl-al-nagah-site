@@ -1,0 +1,17 @@
+{
+  "siteName": "أهل النجاح",
+  "tagline": "كل ما تحتاجه في مكان واحد",
+  "downloadSource": "Google Drive",
+  "apkUrl": "https://drive.google.com/uc?export=download&id=1De9qUFinXkzCbCG5250h7CCIM8Ha2gKu",
+  "apkFileName": "ahl-elnagah.apk",
+  "downloadsEnabled": true,
+  "versionName": "1.0",
+  "versionCode": 1,
+  "minAndroidLabel": "Android 7.0+",
+  "fileSizeLabel": "31.5 ميجابايت",
+  "releaseDateLabel": "2026-12-28",
+  "configUpdatedAt": "2026-12-28T01:00:00Z",
+  "appDescription": "دليل وخدمات قرية النجاح الشامل على هاتفك: المحلات، المستشفيات، العيادات، الصيدليات، السوق، الصنايعية، التعليم، المكتبات والأدوات المدرسية، المفقودات، المواصلات والوظائف.",
+  "releaseNotes": "يشمل هذا الإصدار جميع أقسام دليل قرية النجاح: المحلات، المستشفيات والعيادات والصيدليات، قسم المكتبات والأدوات المدرسية بمنتجاتها وأسعارها وعروضها، السوق والصنايعية، الوظائف والمواصلات، المفقودات وأخبار القرية، ونظام التفعيل الداخلي بكود OTP من 6 أرقام.",
+  "useFirestoreOverrides": true
+}
